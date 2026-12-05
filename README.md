@@ -7,18 +7,15 @@
 
 ## Product Backlog (Scrum User Stories)
 
-1. **US-01 — Definir nickname de jogador:** Como visitante, quero introduzir um nickname antes de iniciar uma partida para me identificar perante os adversários.
-2. **US-02 — Jogar contra o robot (IA):** Como jogador, quero iniciar uma partida contra o computador/robot para praticar ou jogar sozinho a qualquer momento.
-3. **US-03 — Criar sala privada e convidar amigo:** Como jogador, quero gerar um link de convite para uma partida privada para jogar diretamente com um colega.
-4. **US-04 — Jogar partida online aleatória:** Como jogador, quero entrar na fila de matchmaking online para disputar uma partida contra outro utilizador disponível.
-5. **US-05 — Consultar regras e guias do jogo:** Como novo jogador, quero aceder aos guias e instruções do jogo para compreender a disposição dos navios e as regras de ataque.
-6. **US-06 — Posicionar navios manualmente no tabuleiro:** Como jogador na fase de preparação, quero arrastar ou clicar para colocar e rodar os meus navios na grelha antes do início da batalha.
-7. **US-07 — Posicionar navios aleatoriamente:** Como jogador na fase de preparação, quero usar a opção de colocação aleatória para distribuir rapidamente a minha frota no tabuleiro.
-8. **US-08 — Confirmar frota e iniciar combate:** Como jogador, quero confirmar a posição dos meus navios após a colocação para dar início à fase de disparos.
-9. **US-09 — Efetuar disparos no tabuleiro adversário:** Como jogador no meu turno, quero clicar numa célula da grelha inimiga para atacar e verificar se acertei num navio, afundei ou falhei.
-10. **US-10 — Visualizar estado da partida e resultado final:** Como jogador, quero ver o painel de estado dos navios restantes e a mensagem de vitória ou derrota no final da partida.
-11. **US-11 — Enviar mensagens ou reações no chat da partida:** Como jogador em partida, quero enviar mensagens ou emojis no chat do jogo para interagir com o adversário.
-12. **US-12 — Criar um torneio de Batalha Naval:** Como utilizador, quero aceder à criação de torneios para configurar um campeonato de Battleships com vários participantes.
-13. **US-13 — Consultar os meus torneios:** Como utilizador, quero visualizar a lista dos torneios em que participo ou que criei para acompanhar os resultados.
-14. **US-14 — Consultar classificação e sistema Ranka:** Como jogador competitivo, quero aceder à página de ranking para perceber como funciona a pontuação e a tabela classificativa.
-15. **US-15 — Explorar loja e planos Plus:** Como utilizador, quero consultar a loja e as vantagens do plano Plus para conhecer opções de personalização e funcionalidades adicionais.
+1. **US-01 — Definir nickname na primeira utilização:** Como jogador sem sessão iniciada, quero introduzir um nickname (mínimo de 3 caracteres) na janela "Who are you?" para entrar no jogo identificado.
+2. **US-02 — Iniciar partida contra o robot:** Como jogador, quero selecionar "Play vs robot" para iniciar rapidamente uma partida contra um adversário automático.
+3. **US-03 — Criar partida com amigo ou torneio:** Como jogador, quero aceder a "Play with a friend" ou "Create tournament" para jogar com outra pessoa ou organizar um torneio.
+4. **US-04 — Consultar regras e guias do jogo:** Como jogador, quero aceder a "Game guides" no menu lateral para consultar as regras e o funcionamento do Battleship Online.
+5. **US-05 — Efetuar disparo simples no tabuleiro adversário:** Como jogador no meu turno ("IT'S YOUR TURN!"), quero clicar numa célula de "Attack your opponent!" para atacar e ver se acerto ou falho.
+6. **US-06 — Utilizar ferramentas/poderes especiais de ataque:** Como jogador durante a partida, quero selecionar e usar as habilidades especiais disponíveis na barra inferior do tabuleiro de ataque para atingir várias células ou explorar áreas.
+7. **US-07 — Acompanhar o estado da frota e o temporizador:** Como jogador em partida, quero visualizar os meus barcos em "Your boats", a pontuação/marcador e o tempo restante de cada jogador para gerir a minha estratégia.
+8. **US-08 — Enviar mensagens no chat da partida:** Como jogador dentro de uma sala de jogo, quero escrever e enviar mensagens na caixa de chat em baixo à direita para comunicar durante a partida.
+9. **US-09 — Desistir da partida em curso:** Como jogador durante uma partida, quero clicar em "Resign" para terminar antecipadamente o jogo atual.
+10. **US-10 — Visualizar resultado final e repetir ou sair da sala:** Como jogador no fim da partida, quero ver o resultado ("YOU LOST!" ou vitória) e escolher entre "Play again!" ou "Leave room" para continuar ou regressar.
+11. **US-11 — Consultar ranking (Ranka) e histórico/amigos:** Como jogador, quero aceder às secções "Ranka", "Friends" ou "History" para consultar classificações, contactos ou partidas anteriores.
+12. **US-12 — Consultar loja e itens/opções do jogo:** Como jogador, quero aceder à "Shop" (ou pré-visualização da loja) para ver itens disponíveis e opções da conta/plataforma.
