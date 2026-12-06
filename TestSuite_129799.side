@@ -1,0 +1,190 @@
+{
+  "id": "8bb6eb4d-70f1-4cd7-8af1-fcdf24a0c756",
+  "version": "2.0",
+  "name": "TestSuite_129799",
+  "url": "https://papergames.io/",
+  "tests": [{
+    "id": "ea05d6bf-a74c-4042-ae94-458f3adf5cfd",
+    "name": "UserStoryTest12",
+    "commands": [{
+      "id": "95559f1a-d5d4-45c2-b51e-36e6d43277f1",
+      "comment": "Abri o jogo",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6c25deb2-5bc0-4be3-a9ff-6c1a676d0706",
+      "comment": "Defini o tamanho da janela",
+      "command": "setWindowSize",
+      "target": "1208x1027",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7af6d67b-fdbd-4e73-87dd-3b4dd1618a46",
+      "comment": "Cliquei na Shop",
+      "command": "click",
+      "target": "linkText=Shop",
+      "targets": [
+        ["linkText=Shop", "linkText"],
+        ["css=.cdk-focused", "css:finder"],
+        ["xpath=//a[contains(@href, '/en/shop')]", "xpath:href"],
+        ["xpath=//li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Shop')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "22745e43-497b-4d60-abf8-4d5b4f0918c2",
+    "name": "UserStoryTest3",
+    "commands": [{
+      "id": "d89a0ee1-aa67-4b9e-88b0-77b57f5fee44",
+      "comment": "Abri o jogo",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d988ee28-0077-4d29-814b-5d2d31113931",
+      "comment": "Tamanho da janela",
+      "command": "setWindowSize",
+      "target": "1208x1027",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "bf195212-1056-4244-88d3-f371acd7a99f",
+      "comment": "Cliquei em Create tournament",
+      "command": "click",
+      "target": "linkText=Create tournament",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0b4fff7f-9071-42a9-ad22-e65f4a99017f",
+      "comment": "Voltei ao inicio",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "534bddf1-d521-43aa-aa04-fa5b42227ac3",
+      "comment": "Cliquei em Play with a friend",
+      "command": "click",
+      "target": "linkText=Play with a friend",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "c28d5b13-4813-4484-a58f-0cbe6a121232",
+    "name": "UserStoryTest11",
+    "commands": [{
+      "id": "c590327f-926c-4a6f-abe8-5a3019829b07",
+      "comment": "Abri o jogo",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5949da49-04e3-48bf-8046-2e37e091f086",
+      "comment": "Tamanho da janela",
+      "command": "setWindowSize",
+      "target": "1208x1027",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2da18fef-c2b3-4c62-a31c-331ff5ea6df0",
+      "comment": "Cliquei em Friends",
+      "command": "click",
+      "target": "linkText=Friends",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d29d9809-f94e-427c-ba7e-4aa1927ba8ee",
+      "comment": "Voltei ao inicio",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b98c046e-daa4-4801-bdd1-f2cc68118123",
+      "comment": "Cliquei em RANKA",
+      "command": "click",
+      "target": "linkText=RANKA",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9e075ca3-59a3-4f00-81ca-739125e651b1",
+      "comment": "Voltei ao inicio",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "48b36d7c-1ca5-4b0d-9076-ad0fd9f87713",
+      "comment": "Cliquei em History",
+      "command": "click",
+      "target": "linkText=History",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "88edeb40-9341-45ef-b4d5-faf7333e98c2",
+    "name": "UserStoryTest7",
+    "commands": [{
+      "id": "769f2bdc-d311-4666-a61e-4fe9edd388e0",
+      "comment": "Abri o jogo",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0f1283a4-1977-4473-8db5-2cdb45253950",
+      "comment": "janela do jogo",
+      "command": "setWindowSize",
+      "target": "1208x1027",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ada88bd2-6e05-43f3-9e32-8932d69ebe60",
+      "comment": "Cliquei no botao de Play vs Robot ",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a3acb881-8d8c-4c44-aa26-f5ac28be3d4e",
+      "comment": "verifiquei que existe o tabuleiro do Robot",
+      "command": "waitForElementVisible",
+      "target": "css=.opponent",
+      "targets": [
+        ["css=.opponent", "css:finder"],
+        ["xpath=//div[@id='battleships']/div[2]", "xpath:idRelative"],
+        ["xpath=//app-battleship/div/div/div[2]", "xpath:position"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "f093382c-10fa-427a-9e81-e4018dedf95c",
+      "comment": "Verifiquei que existe o botao de abort game",
+      "command": "waitForElementVisible",
+      "target": "css=.btn",
+      "targets": [
+        ["css=.btn", "css:finder"],
+        ["xpath=//span/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Abort game')]", "xpath:innerText"]
+      ],
+      "value": "30000"
+    }]
+  }],
+  "suites": [{
+    "id": "0807d5c7-e9f7-471b-988a-468cb5221055",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["ea05d6bf-a74c-4042-ae94-458f3adf5cfd"]
+  }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}
